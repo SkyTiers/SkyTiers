@@ -1,0 +1,266 @@
+@charset "UTF-8";
+body {
+    background: #191919;
+    font-family:'Poppins','M PLUS 1p', sans-serif;
+}
+body::-webkit-scrollbar {
+    width: 10px;
+    background: #191919;
+}
+body::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg,rgba(0, 183, 255, 1) 0%, rgba(0, 76, 143, 1) 100%);
+    border-radius: 5px;
+}
+body::-webkit-scrollbar-button {
+    background: #ffffff;
+    border-radius: 3px;
+    height: 10px;
+}
+header {
+    position: fixed;
+    top: 10px;
+    left: 0;
+    height: 420px;
+    width: 270px;
+    border-radius: 20px;
+    transition: all 0.3s ease-out;
+    z-index: 100;
+    background: #191919;
+}
+.scrolled {
+    background: #141414;
+    left: 2%;
+    border: 1px solid #414141;
+}
+.main h1 img{
+    height: 100px;
+    position: relative;
+    top: 10px;
+    left: 10px;
+    text-align: center;
+    color: #bababa;
+}
+.main h1 a span {
+    color: #00c4ff;
+}
+ul {
+    position: relative;
+    top: 30px;
+    font-size: 25px;
+}
+.nav {
+    position: relative;
+    top: -5px;
+    left: -10px;
+}
+.navimg {
+    width: 40px;
+    margin-right: 30px;
+}
+.navd {
+    position: relative;
+    left: 10px;
+}
+li {
+    margin-bottom: 10px;
+    padding: 10px;
+    width: 220px;
+    position: relative;
+    left: 15px;
+    border-radius: 25px;
+    transition: all 0.3s linear;
+}
+li:hover {
+    background-color: #0f0f0f;
+}
+footer {
+    border-top: 1px solid #414141;
+    background: #141414;
+    height: 200px;
+}
+footer h2 {
+    font-size: 25px;
+    position: relative;
+    top: 50px;
+    left: 50px;
+    display: inline-block;
+    color: #a2a2a2;
+}
+footer p {
+    font-size: 20px;
+    color: #a2a2a2;
+    position: relative;
+    top: 60px;
+    left: 50px;
+    display: block;
+    width: 50%;
+}
+.copyright {
+    font-size: 15px;
+    position: relative;
+    top: 50px;
+    left: 10px;
+    color: #a5a5a5;
+}
+.main {
+    margin-bottom: 100px;
+}
+.m {
+    height: 1500px;
+}
+.serverip {
+    position: relative;
+    top: 10px;
+    left: 30px;
+}
+.iptitle {
+    color: #a2a2a2;
+    font-size: 20px;
+}
+.serverip button {
+    position: relative;
+    top: 15px;
+    left: -15px;
+}
+.ip {
+    border: solid 1px #414141;
+    font-size: 20px;
+    color: #a2a2a2;
+    background: #0e0e0e;
+    padding: 10px;
+    border-radius: 10px;
+    transition: all 0.3s ease-out;
+}
+.ip:hover {
+    background: #101010;
+}
+.rank {
+    position: relative;
+    top: 50px;
+    left: 20%;
+    display: block;
+    height: 100px;
+    width: 70%;
+    background: #0e0e0e;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 10px 1px black;
+    transition: all 0.3s ease-out;
+}
+.rank:hover {
+    top: 45px;
+    box-shadow: 0 0 10px 1px #4a4a4a;
+}
+.rank img {
+    height: 50px;
+    position: relative;
+    top: 25px;
+    left: 30px;
+}
+.name {
+    font-size: 30px;
+    position: relative;
+    top: 5px;
+    left: 50px;
+    font-weight: 600;
+    color: #a2a2a2;
+}
+.one .name {
+    color: gold;
+}
+.two .name {
+    color: silver;
+}
+.three .name {
+    color: orange;
+}
+.division {
+    font-size: 20px;
+    position: relative;
+    top: 35px;
+    left: -90px;
+    color: #a2a2a2;
+}
+.division img {
+    position: relative;
+    top: 0;
+    left: 0;
+    height: 30px;
+}
+.noblock {
+    position: relative;
+    top: -55px;
+    left: 75%;
+    width: 30px;
+    display: block;
+}
+.block {
+    position: relative;
+    top: -128px;
+    left: 79%;
+    width: 30px;
+    display: block;
+}
+.gspan {
+    position: relative;
+    top: 13px;
+    left: 40px;
+    color: gold;
+    font-weight: 700;
+    font-size: 20px;
+}
+.Core {
+    position: relative;
+    top: -201px;
+    left: 83%;
+    width: 30px;
+    display: block;
+}
+.Bed {
+    position: relative;
+    top: -273px;
+    left: 87%;
+    width: 30px;
+    display: block;
+}
+.Boss {
+    position: relative;
+    top: -345px;
+    left: 91.5%;
+    width: 30px;
+    display: block;
+}
+.number {
+    font-size: 50px;
+    position: relative;
+    top: 20px;
+    left: 30px;
+    display: inline-block;
+    color: #a2a2a2;
+}
+.sita .name {
+    top: 0;
+    left: 65px;
+}
+.sita .division {
+    top: 30px;
+    left: -70px;
+}
+.sita .division img {
+    top: -5px;
+}
+.num,.player,.tiers {
+    color: #a2a2a2;
+    font-size: 20px;
+    position: relative;
+    top: 30px;
+}
+.num {
+    left: 450px;
+}
+.player {
+    left: 520px;
+}
+.tiers {
+    left: 1540px;
+}
